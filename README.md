@@ -2,9 +2,9 @@
 <p align="center">Business Information Systems + Business Analytics @ San Francisco State University · Minors in CS, AI and Data Science</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/andrew-lubega-4b3040218"><img src="https://img.shields.io/badge/LinkedIn-2B1D14?style=for-the-badge&logo=linkedin&logoColor=F1E6DA" alt="LinkedIn"></a>
-  <a href="https://public.tableau.com/app/profile/mukisa.lubega/vizzes"><img src="https://img.shields.io/badge/Tableau_Public-2B1D14?style=for-the-badge&logo=tableau&logoColor=F1E6DA" alt="Tableau Public"></a>
-  <a href="mailto:alubega.cs@gmail.com"><img src="https://img.shields.io/badge/Email-2B1D14?style=for-the-badge&logo=gmail&logoColor=F1E6DA" alt="Email"></a>
+  <a href="https://linkedin.com/in/andrew-lubega-4b3040218"><img src="https://img.shields.io/badge/LinkedIn-F5F5F5?style=for-the-badge&logo=linkedin&logoColor=000000" alt="LinkedIn"></a>
+  <a href="https://public.tableau.com/app/profile/mukisa.lubega/vizzes"><img src="https://img.shields.io/badge/Tableau_Public-F5F5F5?style=for-the-badge&logo=tableau&logoColor=000000" alt="Tableau Public"></a>
+  <a href="mailto:alubega.cs@gmail.com"><img src="https://img.shields.io/badge/Email-F5F5F5?style=for-the-badge&logo=gmail&logoColor=000000" alt="Email"></a>
 </p>
 
 ### About me
@@ -25,28 +25,28 @@ I build at the intersection of finance and technology. I want to help everyday p
 ### Tech stack
 
 **Languages**<br>
-![JavaScript](https://img.shields.io/badge/JavaScript-8A6A3F?style=flat-square&logo=javascript&logoColor=FFF8EE)
-![Python](https://img.shields.io/badge/Python-8A6A3F?style=flat-square&logo=python&logoColor=FFF8EE)
-![SQL](https://img.shields.io/badge/SQL-8A6A3F?style=flat-square&logo=mysql&logoColor=FFF8EE)
-![Dart](https://img.shields.io/badge/Dart-8A6A3F?style=flat-square&logo=dart&logoColor=FFF8EE)
-![HTML5](https://img.shields.io/badge/HTML5-8A6A3F?style=flat-square&logo=html5&logoColor=FFF8EE)
-![CSS3](https://img.shields.io/badge/CSS3-8A6A3F?style=flat-square&logo=css3&logoColor=FFF8EE)
+![JavaScript](https://img.shields.io/badge/JavaScript-1F1F1F?style=flat-square&logo=javascript&logoColor=FFFFFF)
+![Python](https://img.shields.io/badge/Python-1F1F1F?style=flat-square&logo=python&logoColor=FFFFFF)
+![SQL](https://img.shields.io/badge/SQL-1F1F1F?style=flat-square&logo=mysql&logoColor=FFFFFF)
+![Dart](https://img.shields.io/badge/Dart-1F1F1F?style=flat-square&logo=dart&logoColor=FFFFFF)
+![HTML5](https://img.shields.io/badge/HTML5-1F1F1F?style=flat-square&logo=html5&logoColor=FFFFFF)
+![CSS3](https://img.shields.io/badge/CSS3-1F1F1F?style=flat-square&logo=css3&logoColor=FFFFFF)
 
 **Data and BI**<br>
-![Tableau](https://img.shields.io/badge/Tableau-8A6A3F?style=flat-square&logo=tableau&logoColor=FFF8EE)
-![SAP Datasphere](https://img.shields.io/badge/SAP_Datasphere-8A6A3F?style=flat-square&logo=sap&logoColor=FFF8EE)
-![MySQL](https://img.shields.io/badge/MySQL-8A6A3F?style=flat-square&logo=mysql&logoColor=FFF8EE)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-8A6A3F?style=flat-square&logo=googlesheets&logoColor=FFF8EE)
+![Tableau](https://img.shields.io/badge/Tableau-4A4A4A?style=flat-square&logo=tableau&logoColor=FFFFFF)
+![SAP Datasphere](https://img.shields.io/badge/SAP_Datasphere-4A4A4A?style=flat-square&logo=sap&logoColor=FFFFFF)
+![MySQL](https://img.shields.io/badge/MySQL-4A4A4A?style=flat-square&logo=mysql&logoColor=FFFFFF)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-4A4A4A?style=flat-square&logo=googlesheets&logoColor=FFFFFF)
 
 **AI, APIs and cloud**<br>
-![Plaid API](https://img.shields.io/badge/Plaid_API-8A6A3F?style=flat-square&logo=plaid&logoColor=FFF8EE)
-![MindStudio](https://img.shields.io/badge/MindStudio-8A6A3F?style=flat-square)
-![Firebase](https://img.shields.io/badge/Firebase-8A6A3F?style=flat-square&logo=firebase&logoColor=FFF8EE)
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-8A6A3F?style=flat-square&logo=amazonec2&logoColor=FFF8EE)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-8A6A3F?style=flat-square&logo=googlecloud&logoColor=FFF8EE)
+![Plaid API](https://img.shields.io/badge/Plaid_API-9E9E9E?style=flat-square&logo=plaid&logoColor=000000)
+![MindStudio](https://img.shields.io/badge/MindStudio-9E9E9E?style=flat-square)
+![Firebase](https://img.shields.io/badge/Firebase-9E9E9E?style=flat-square&logo=firebase&logoColor=000000)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-9E9E9E?style=flat-square&logo=amazonec2&logoColor=000000)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-9E9E9E?style=flat-square&logo=googlecloud&logoColor=000000)
 
 **Tools**<br>
-![Flutter](https://img.shields.io/badge/Flutter-8A6A3F?style=flat-square&logo=flutter&logoColor=FFF8EE)
-![Git](https://img.shields.io/badge/Git-8A6A3F?style=flat-square&logo=git&logoColor=FFF8EE)
-![Jira](https://img.shields.io/badge/Jira-8A6A3F?style=flat-square&logo=jira&logoColor=FFF8EE)
-![Microsoft Project](https://img.shields.io/badge/MS_Project-8A6A3F?style=flat-square&logo=microsoft&logoColor=FFF8EE)
+![Flutter](https://img.shields.io/badge/Flutter-707070?style=flat-square&logo=flutter&logoColor=FFFFFF)
+![Git](https://img.shields.io/badge/Git-707070?style=flat-square&logo=git&logoColor=FFFFFF)
+![Jira](https://img.shields.io/badge/Jira-707070?style=flat-square&logo=jira&logoColor=FFFFFF)
+![Microsoft Project](https://img.shields.io/badge/MS_Project-707070?style=flat-square&logo=microsoft&logoColor=FFFFFF)
