@@ -1,10 +1,13 @@
-<h1 align="center">Hi, I'm Mukisa Lubega</h1>
-<p align="center">Business Information Systems + Business Analytics @ San Francisco State University · Minors in CS, AI and Data Science</p>
+<p align="center">
+  <img src="assets/banner.svg" alt="Mukisa Lubega · Information Systems · Business Analytics · Finance, Data, Technology" width="100%">
+</p>
+
+<p align="center">Information Systems + Business Analytics @ San Francisco State University · Minors in CS, AI and Decision Sciences</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/andrew-lubega-4b3040218"><img src="https://img.shields.io/badge/LinkedIn-F5F5F5?style=for-the-badge&logo=linkedin&logoColor=000000" alt="LinkedIn"></a>
-  <a href="https://public.tableau.com/app/profile/mukisa.lubega/vizzes"><img src="https://img.shields.io/badge/Tableau_Public-F5F5F5?style=for-the-badge&logo=tableau&logoColor=000000" alt="Tableau Public"></a>
-  <a href="mailto:alubega.cs@gmail.com"><img src="https://img.shields.io/badge/Email-F5F5F5?style=for-the-badge&logo=gmail&logoColor=000000" alt="Email"></a>
+  <a href="https://linkedin.com/in/andrew-lubega-4b3040218"><img src="https://img.shields.io/badge/LinkedIn-050505?style=for-the-badge&logo=linkedin&logoColor=C8A96A" alt="LinkedIn"></a>
+  <a href="https://public.tableau.com/app/profile/mukisa.lubega/vizzes"><img src="https://img.shields.io/badge/Tableau_Public-050505?style=for-the-badge&logo=tableau&logoColor=C8A96A" alt="Tableau Public"></a>
+  <a href="mailto:alubega.cs@gmail.com"><img src="https://img.shields.io/badge/Email-050505?style=for-the-badge&logo=gmail&logoColor=C8A96A" alt="Email"></a>
 </p>
 
 ### About me
@@ -12,6 +15,7 @@
 I build at the intersection of finance and technology. I want to help everyday people and businesses take control of their money, using tech to make finance simpler.
 
 - **Building:** [Xpense](https://github.com/andrewLubega/xpense-ai-agent), an AI agent that tracks spending through the Plaid API and emails budget alerts
+- **Working:** Collegiate Financial Representative Intern at Northwestern Mutual (Titanium Award)
 - **Studying:** data warehousing (SAP Datasphere), database design (MySQL) and IT project management
 - **Interests:** fintech, product management, data and AI
 
@@ -20,33 +24,34 @@ I build at the intersection of finance and technology. I want to help everyday p
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [Xpense AI Agent](https://github.com/andrewLubega/xpense-ai-agent) | Agentic expense tracker: pulls bank transactions, categorizes them with AI, logs them to Google Sheets, emails budget alerts | MindStudio, JavaScript, Plaid API, Python |
+| Spotify Data Model *(repo coming soon)* | 15-table relational model of Spotify's music catalog and user experience | MySQL, SQL |
 | [Kicks for Nerds](https://github.com/andrewLubega/Kicks_for_nerds) | Social app prototype for sneaker collectors | Flutter, Dart, Firebase |
 
 ### Tech stack
 
 **Languages**<br>
-![JavaScript](https://img.shields.io/badge/JavaScript-1F1F1F?style=flat-square&logo=javascript&logoColor=FFFFFF)
-![Python](https://img.shields.io/badge/Python-1F1F1F?style=flat-square&logo=python&logoColor=FFFFFF)
-![SQL](https://img.shields.io/badge/SQL-1F1F1F?style=flat-square&logo=mysql&logoColor=FFFFFF)
-![Dart](https://img.shields.io/badge/Dart-1F1F1F?style=flat-square&logo=dart&logoColor=FFFFFF)
-![HTML5](https://img.shields.io/badge/HTML5-1F1F1F?style=flat-square&logo=html5&logoColor=FFFFFF)
-![CSS3](https://img.shields.io/badge/CSS3-1F1F1F?style=flat-square&logo=css3&logoColor=FFFFFF)
+![JavaScript](https://img.shields.io/badge/JavaScript-050505?style=flat-square&logo=javascript&logoColor=C8A96A)
+![Python](https://img.shields.io/badge/Python-050505?style=flat-square&logo=python&logoColor=C8A96A)
+![SQL](https://img.shields.io/badge/SQL-050505?style=flat-square&logo=mysql&logoColor=C8A96A)
+![Dart](https://img.shields.io/badge/Dart-050505?style=flat-square&logo=dart&logoColor=C8A96A)
+![HTML5](https://img.shields.io/badge/HTML5-050505?style=flat-square&logo=html5&logoColor=C8A96A)
+![CSS3](https://img.shields.io/badge/CSS3-050505?style=flat-square&logo=css3&logoColor=C8A96A)
 
 **Data and BI**<br>
-![Tableau](https://img.shields.io/badge/Tableau-4A4A4A?style=flat-square&logo=tableau&logoColor=FFFFFF)
-![SAP Datasphere](https://img.shields.io/badge/SAP_Datasphere-4A4A4A?style=flat-square&logo=sap&logoColor=FFFFFF)
-![MySQL](https://img.shields.io/badge/MySQL-4A4A4A?style=flat-square&logo=mysql&logoColor=FFFFFF)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-4A4A4A?style=flat-square&logo=googlesheets&logoColor=FFFFFF)
+![Tableau](https://img.shields.io/badge/Tableau-050505?style=flat-square&logo=tableau&logoColor=C8A96A)
+![SAP Datasphere](https://img.shields.io/badge/SAP_Datasphere-050505?style=flat-square&logo=sap&logoColor=C8A96A)
+![MySQL](https://img.shields.io/badge/MySQL-050505?style=flat-square&logo=mysql&logoColor=C8A96A)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-050505?style=flat-square&logo=googlesheets&logoColor=C8A96A)
 
 **AI, APIs and cloud**<br>
-![Plaid API](https://img.shields.io/badge/Plaid_API-9E9E9E?style=flat-square&logo=plaid&logoColor=000000)
-![MindStudio](https://img.shields.io/badge/MindStudio-9E9E9E?style=flat-square)
-![Firebase](https://img.shields.io/badge/Firebase-9E9E9E?style=flat-square&logo=firebase&logoColor=000000)
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-9E9E9E?style=flat-square&logo=amazonec2&logoColor=000000)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-9E9E9E?style=flat-square&logo=googlecloud&logoColor=000000)
+![Plaid API](https://img.shields.io/badge/Plaid_API-050505?style=flat-square&logo=plaid&logoColor=C8A96A)
+![MindStudio](https://img.shields.io/badge/MindStudio-050505?style=flat-square)
+![Firebase](https://img.shields.io/badge/Firebase-050505?style=flat-square&logo=firebase&logoColor=C8A96A)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-050505?style=flat-square&logo=amazonec2&logoColor=C8A96A)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-050505?style=flat-square&logo=googlecloud&logoColor=C8A96A)
 
 **Tools**<br>
-![Flutter](https://img.shields.io/badge/Flutter-707070?style=flat-square&logo=flutter&logoColor=FFFFFF)
-![Git](https://img.shields.io/badge/Git-707070?style=flat-square&logo=git&logoColor=FFFFFF)
-![Jira](https://img.shields.io/badge/Jira-707070?style=flat-square&logo=jira&logoColor=FFFFFF)
-![Microsoft Project](https://img.shields.io/badge/MS_Project-707070?style=flat-square&logo=microsoft&logoColor=FFFFFF)
+![Flutter](https://img.shields.io/badge/Flutter-050505?style=flat-square&logo=flutter&logoColor=C8A96A)
+![Git](https://img.shields.io/badge/Git-050505?style=flat-square&logo=git&logoColor=C8A96A)
+![Jira](https://img.shields.io/badge/Jira-050505?style=flat-square&logo=jira&logoColor=C8A96A)
+![Microsoft Project](https://img.shields.io/badge/MS_Project-050505?style=flat-square&logo=microsoft&logoColor=C8A96A)
