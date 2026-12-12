@@ -24,7 +24,7 @@ I build at the intersection of finance and technology. I want to help everyday p
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [Xpense AI Agent](https://github.com/andrewLubega/xpense-ai-agent) | Agentic expense tracker: pulls bank transactions, categorizes them with AI, logs them to Google Sheets, emails budget alerts | MindStudio, JavaScript, Plaid API, Python |
-| Spotify Data Model *(repo coming soon)* | 15-table relational model of Spotify's music catalog and user experience | MySQL, SQL |
+| [Spotify Database](https://github.com/andrewLubega/spotify-db) | 15-table MySQL database of Spotify's music catalog and listener activity: EER design, 3NF relational model, constraints and triggers | MySQL, SQL, MySQL Workbench |
 | [Kicks for Nerds](https://github.com/andrewLubega/Kicks_for_nerds) | Social app prototype for sneaker collectors | Flutter, Dart, Firebase |
 
 ### Tech stack
