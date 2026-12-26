@@ -15,14 +15,15 @@
 I build at the intersection of finance and technology. I want to help everyday people and businesses take control of their money, using tech to make finance simpler.
 
 - **Building:** [Xpense](https://github.com/andrewLubega/xpense-ai-agent), an AI agent that tracks spending through the Plaid API and emails budget alerts
-- **Working:** Collegiate Financial Representative Intern at Northwestern Mutual (Titanium Award)
-- **Studying:** data warehousing (SAP Datasphere), database design (MySQL) and IT project management
+- **Previously:** Collegiate Financial Representative Intern at Northwestern Mutual (Titanium Award)
+- **Studying:** A/B testing and data analysis in Python, data warehousing (SAP Datasphere), database design (MySQL) and IT project management
 - **Interests:** fintech, product management, data and AI
 
 ### Featured projects
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| [Mobile Game A/B Test](https://github.com/andrewLubega/mobile-game-ab-test) | Retention analysis of 90,189 players: tested moving a level gate, found a 0.82-point drop in 7-day retention and recommended against it | Python, pandas, statsmodels, matplotlib |
 | [Xpense AI Agent](https://github.com/andrewLubega/xpense-ai-agent) | Agentic expense tracker: pulls bank transactions, categorizes them with AI, logs them to Google Sheets, emails budget alerts | MindStudio, JavaScript, Plaid API, Python |
 | [Spotify Database](https://github.com/andrewLubega/spotify-db) | 15-table MySQL database of Spotify's music catalog and listener activity: EER design, 3NF relational model, constraints and triggers | MySQL, SQL, MySQL Workbench |
 | [Kicks for Nerds](https://github.com/andrewLubega/Kicks_for_nerds) | Social app prototype for sneaker collectors | Flutter, Dart, Firebase |
@@ -38,6 +39,8 @@ I build at the intersection of finance and technology. I want to help everyday p
 ![CSS3](https://img.shields.io/badge/CSS3-050505?style=flat-square&logo=css3&logoColor=C8A96A)
 
 **Data and BI**<br>
+![pandas](https://img.shields.io/badge/pandas-050505?style=flat-square&logo=pandas&logoColor=C8A96A)
+![Jupyter](https://img.shields.io/badge/Jupyter-050505?style=flat-square&logo=jupyter&logoColor=C8A96A)
 ![Tableau](https://img.shields.io/badge/Tableau-050505?style=flat-square&logo=tableau&logoColor=C8A96A)
 ![SAP Datasphere](https://img.shields.io/badge/SAP_Datasphere-050505?style=flat-square&logo=sap&logoColor=C8A96A)
 ![MySQL](https://img.shields.io/badge/MySQL-050505?style=flat-square&logo=mysql&logoColor=C8A96A)
