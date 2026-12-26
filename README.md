@@ -14,10 +14,13 @@
 
 I build at the intersection of finance and technology. I want to help everyday people and businesses take control of their money, using tech to make finance simpler.
 
-- **Building:** [Xpense](https://github.com/andrewLubega/xpense-ai-agent), an AI agent that tracks spending through the Plaid API and emails budget alerts
+- **Built:** [Xpense](https://github.com/andrewLubega/xpense-ai-agent), an AI agent that tracks spending through the Plaid API and emails budget alerts
+- **Building:** a Python data analytics portfolio, starting with a [mobile game A/B test](https://github.com/andrewLubega/mobile-game-ab-test)
 - **Previously:** Collegiate Financial Representative Intern at Northwestern Mutual (Titanium Award)
-- **Studying:** A/B testing and data analysis in Python, data warehousing (SAP Datasphere), database design (MySQL) and IT project management
+- **Studying:** data analysis in Python, statistics and A/B testing
+- **Coursework:** data warehousing (SAP Datasphere), database design (MySQL) and IT project management
 - **Interests:** fintech, product management, data and AI
+- **Open to:** data analytics, business intelligence and product roles
 
 ### Featured projects
 
@@ -31,9 +34,9 @@ I build at the intersection of finance and technology. I want to help everyday p
 ### Tech stack
 
 **Languages**<br>
-![JavaScript](https://img.shields.io/badge/JavaScript-050505?style=flat-square&logo=javascript&logoColor=C8A96A)
 ![Python](https://img.shields.io/badge/Python-050505?style=flat-square&logo=python&logoColor=C8A96A)
 ![SQL](https://img.shields.io/badge/SQL-050505?style=flat-square&logo=mysql&logoColor=C8A96A)
+![JavaScript](https://img.shields.io/badge/JavaScript-050505?style=flat-square&logo=javascript&logoColor=C8A96A)
 ![Dart](https://img.shields.io/badge/Dart-050505?style=flat-square&logo=dart&logoColor=C8A96A)
 ![HTML5](https://img.shields.io/badge/HTML5-050505?style=flat-square&logo=html5&logoColor=C8A96A)
 ![CSS3](https://img.shields.io/badge/CSS3-050505?style=flat-square&logo=css3&logoColor=C8A96A)
