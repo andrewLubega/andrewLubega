@@ -15,7 +15,7 @@
 I build at the intersection of finance and technology. I want to help everyday people and businesses take control of their money, using tech to make finance simpler.
 
 - **Built:** [Xpense](https://github.com/andrewLubega/xpense-ai-agent), an AI agent that tracks spending through the Plaid API and emails budget alerts
-- **Building:** a Python data analytics portfolio, starting with a [mobile game A/B test](https://github.com/andrewLubega/mobile-game-ab-test)
+- **Building:** a Python data analytics portfolio, including a [mobile game A/B test](https://github.com/andrewLubega/mobile-game-ab-test) and a [streaming popularity analysis](https://github.com/andrewLubega/streaming-popularity-analysis)
 - **Previously:** Collegiate Financial Representative Intern at Northwestern Mutual (Titanium Award)
 - **Studying:** data analysis in Python, statistics and A/B testing
 - **Coursework:** data warehousing (SAP Datasphere), database design (MySQL) and IT project management
@@ -27,6 +27,7 @@ I build at the intersection of finance and technology. I want to help everyday p
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [Mobile Game A/B Test](https://github.com/andrewLubega/mobile-game-ab-test) | Retention analysis of 90,189 players: tested moving a level gate, found a 0.82-point drop in 7-day retention and recommended against it | Python, pandas, statsmodels, matplotlib |
+| [Streaming Popularity Analysis](https://github.com/andrewLubega/streaming-popularity-analysis) | Analysis of 86,872 Spotify tracks: genre explains 38% of the variation in popularity versus 4% for the strongest audio trait, with an [interactive dashboard](https://public.tableau.com/app/profile/mukisa.lubega/viz/WhatGoesWithPopularityonSpotify/SpotifyPopularity) | Python, pandas, SQL, SQLite, Tableau |
 | [Xpense AI Agent](https://github.com/andrewLubega/xpense-ai-agent) | Agentic expense tracker: pulls bank transactions, categorizes them with AI, logs them to Google Sheets, emails budget alerts | MindStudio, JavaScript, Plaid API, Python |
 | [Spotify Database](https://github.com/andrewLubega/spotify-db) | Led a team of 3 to build a 15-table MySQL database of Spotify's music catalog and listener activity: 3NF design, 23 foreign keys, 8 triggers, 413 rows of sample data and 6 analysis queries | MySQL, SQL, MySQL Workbench |
 | [Kicks for Nerds](https://github.com/andrewLubega/Kicks_for_nerds) | Social app prototype for sneaker collectors | Flutter, Dart, Firebase |
