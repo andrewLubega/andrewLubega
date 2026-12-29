@@ -15,7 +15,7 @@
 I build at the intersection of finance and technology. I want to help everyday people and businesses take control of their money, using tech to make finance simpler.
 
 - **Built:** [Xpense](https://github.com/andrewLubega/xpense-ai-agent), an AI agent that tracks spending through the Plaid API and emails budget alerts
-- **Building:** a Python data analytics portfolio, including a [loan default risk model](https://github.com/andrewLubega/loan-default-risk), a [retail customer segmentation](https://github.com/andrewLubega/retail-customer-segmentation), a [mobile game A/B test](https://github.com/andrewLubega/mobile-game-ab-test) and a [streaming popularity analysis](https://github.com/andrewLubega/streaming-popularity-analysis)
+- **Building:** a Python data analytics portfolio, including a [loan default risk model](https://github.com/andrewLubega/loan-default-risk), an [economic data pipeline](https://github.com/andrewLubega/economic-data-pipeline), a [retail customer segmentation](https://github.com/andrewLubega/retail-customer-segmentation), a [mobile game A/B test](https://github.com/andrewLubega/mobile-game-ab-test) and a [streaming popularity analysis](https://github.com/andrewLubega/streaming-popularity-analysis)
 - **Previously:** Collegiate Financial Representative Intern at Northwestern Mutual (Titanium Award)
 - **Studying:** data analysis in Python, statistics and A/B testing
 - **Coursework:** data warehousing (SAP Datasphere), database design (MySQL) and IT project management
@@ -27,6 +27,7 @@ I build at the intersection of finance and technology. I want to help everyday p
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [Loan Default Risk](https://github.com/andrewLubega/loan-default-risk) | Default model tested on 283,026 loans: the riskiest fifth defaulted 24.0% of the time versus 6.4% for the safest, with a recommended approval cutoff | Python, pandas, scikit-learn, matplotlib |
+| [Economic Data Pipeline](https://github.com/andrewLubega/economic-data-pipeline) | Weekly pipeline that pulls US jobs, pay and price data from the BLS API, checks it, loads it into SQLite and redraws a chart of pay growth versus price growth | Python, pandas, SQL, SQLite, GitHub Actions |
 | [Retail Customer Segmentation](https://github.com/andrewLubega/retail-customer-segmentation) | Scored 5,878 customers on recency, frequency and spend: 22% of them bring in 70% of revenue, with a suggested action for each of four segments | Python, pandas, matplotlib |
 | [Mobile Game A/B Test](https://github.com/andrewLubega/mobile-game-ab-test) | Retention analysis of 90,189 players: tested moving a level gate, found a 0.82-point drop in 7-day retention and recommended against it | Python, pandas, statsmodels, matplotlib |
 | [Streaming Popularity Analysis](https://github.com/andrewLubega/streaming-popularity-analysis) | Analysis of 86,872 Spotify tracks: genre explains 38% of the variation in popularity versus 4% for the strongest audio trait, with an [interactive dashboard](https://public.tableau.com/app/profile/mukisa.lubega/viz/WhatGoesWithPopularityonSpotify/SpotifyPopularity) | Python, pandas, SQL, SQLite, Tableau |
